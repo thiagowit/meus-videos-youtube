@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Últimos Vídeos dos Canais</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f2f5;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+      color: #24292e;
+    }
+    h1 {
+      color: #1a202c;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+    }
+    .canal {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      padding: 25px;
+      margin: 0 auto 40px;
+      max-width: 900px;
+    }
+    .canal h2 {
+      color: #1f6feb;
+      margin-top: 0;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+    .videos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+    .videos iframe {
+      width: 100%;
+      max-width: 420px;
+      height: 236px;
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    @media (max-width: 768px) {
+      .videos {
+        gap: 15px;
+      }
+      .videos iframe {
+        max-width: 100%;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Últimos Vídeos dos Canais</h1>
+
+  <div class="canal">
+    <h2>O Maluco Investidor</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=OMALUCOINVESTIDOR"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="canal">
+    <h2>João Rabelo Renda</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=JoaoRabeloRenda"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="canal">
+    <h2>Tec Negócios 10</h2>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=TecNegocios10"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>
